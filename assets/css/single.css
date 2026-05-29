@@ -1,0 +1,737 @@
+/* ============================================================
+   Single Post Styles — Sawt Al Fikr
+   ============================================================ */
+
+/* Layout */
+.single-post-layout {
+  display: grid;
+  grid-template-columns: 1fr 52px;
+  gap: var(--space-8);
+  align-items: start;
+  padding: var(--space-8) 0 var(--space-16);
+}
+
+.single-article {
+  min-width: 0;
+  max-width: 860px;
+}
+
+/* Entry Header */
+.entry-header { margin-bottom: var(--space-8); }
+.entry-badges { display: flex; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-4); }
+.entry-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--color-text);
+  margin-bottom: var(--space-6);
+}
+
+.entry-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-6);
+}
+
+.entry-author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.entry-author-avatar {
+  width: 48px; height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--color-accent);
+}
+
+.entry-author-name {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.entry-meta-details {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  margin-right: auto;
+}
+
+.entry-date, .entry-reading-time, .entry-views {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.entry-featured-image {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: var(--space-8);
+}
+
+.entry-image { width: 100%; height: auto; display: block; }
+
+/* Reading Tools */
+.reading-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding: var(--space-4) var(--space-6);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-8);
+  border: 1px solid var(--color-border);
+}
+
+.font-size-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-1);
+  border: 1px solid var(--color-border);
+}
+
+.font-size-btn {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.font-size-btn:hover { background: var(--color-surface-2); color: var(--color-primary); }
+
+.entry-share {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  background: none;
+  font-family: var(--font-arabic);
+}
+
+.share-btn--whatsapp { color: #25D366; border-color: #25D366; }
+.share-btn--whatsapp:hover { background: #25D366; color: #fff; }
+.share-btn--telegram  { color: #0088CC; border-color: #0088CC; }
+.share-btn--telegram:hover { background: #0088CC; color: #fff; }
+.share-btn--copy { color: var(--color-text-muted); border-color: var(--color-border); }
+.share-btn--copy:hover { color: var(--color-primary); border-color: var(--color-primary); }
+.share-btn--print { color: var(--color-text-muted); border-color: var(--color-border); }
+.share-btn--print:hover { color: var(--color-primary); border-color: var(--color-primary); }
+
+/* TOC */
+.toc-container {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-right: 4px solid var(--color-accent);
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  padding: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.toc-title {
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+  color: var(--color-primary);
+}
+
+.toc-list {
+  padding-right: var(--space-4);
+  list-style: none;
+}
+
+.toc-item { margin-bottom: var(--space-2); }
+.toc-item--h3 { padding-right: var(--space-4); }
+
+.toc-link {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  text-decoration: none;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  display: block;
+  transition: all var(--transition-fast);
+}
+
+.toc-link:hover, .toc-link.is-active {
+  color: var(--color-primary);
+  background: var(--color-surface);
+  font-weight: 600;
+}
+
+/* Post Content */
+.post-content {
+  font-size: var(--font-size-md);
+  line-height: 1.9;
+  color: var(--color-text);
+}
+
+.post-content h2 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin: var(--space-12) 0 var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--color-border);
+  position: relative;
+}
+
+.post-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: 0;
+  width: 50px;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+.post-content h3 {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  margin: var(--space-8) 0 var(--space-3);
+  color: var(--color-primary);
+}
+
+.post-content h4 {
+  font-size: var(--font-size-lg);
+  margin: var(--space-6) 0 var(--space-3);
+}
+
+.post-content p { margin-bottom: var(--space-5); }
+
+.post-content img {
+  border-radius: var(--radius-lg);
+  margin: var(--space-6) auto;
+  display: block;
+}
+
+.post-content ul, .post-content ol {
+  padding-right: var(--space-6);
+  margin-bottom: var(--space-5);
+}
+
+.post-content li { margin-bottom: var(--space-2); }
+.post-content ul li::marker { color: var(--color-accent); }
+.post-content ol li::marker { color: var(--color-primary); font-weight: 700; }
+
+.post-content a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.post-content a:hover { color: var(--color-primary-light, #1a7a5e); }
+
+.post-content blockquote {
+  border-right: 4px solid var(--color-accent);
+  border-left: none;
+  background: var(--color-surface-2);
+  padding: var(--space-5) var(--space-6);
+  margin: var(--space-6) 0;
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+  font-style: italic;
+}
+
+.post-content blockquote p { margin-bottom: 0; }
+
+.post-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-6) 0;
+  font-size: var(--font-size-sm);
+}
+
+.post-content th {
+  background: var(--color-primary);
+  color: #fff;
+  padding: var(--space-3) var(--space-4);
+  text-align: right;
+  font-weight: 600;
+}
+
+.post-content td {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.post-content tr:nth-child(even) td { background: var(--color-surface-2); }
+
+/* Islamic Content Boxes */
+.post-content .quran-verse-box {
+  background: linear-gradient(135deg, var(--color-primary-dark, #093428), var(--color-primary));
+  color: #fff;
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-accent);
+  margin: var(--space-8) 0;
+  text-align: center;
+}
+
+.post-content .quran-verse-box .arabic-text {
+  font-family: var(--font-quran);
+  font-size: 1.8rem;
+  line-height: 2.2;
+  color: #fff;
+  margin-bottom: var(--space-4);
+  display: block;
+}
+
+.post-content .quran-verse-box .translation {
+  font-size: var(--font-size-sm);
+  opacity: 0.85;
+  font-family: var(--font-urdu);
+  line-height: var(--line-height-urdu);
+}
+
+.post-content .hadith-box {
+  border-right: 4px solid var(--color-accent);
+  border-left: none;
+  background: var(--color-surface-2);
+  padding: var(--space-6);
+  border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
+  margin: var(--space-6) 0;
+}
+
+.post-content .hadith-box .arabic-text {
+  font-family: var(--font-quran);
+  font-size: 1.4rem;
+  line-height: 2.1;
+  margin-bottom: var(--space-3);
+  display: block;
+  color: var(--color-primary);
+}
+
+.post-content .hadith-box .source {
+  font-size: var(--font-size-xs);
+  color: var(--color-accent-dark, #a8832e);
+  font-weight: 700;
+}
+
+.post-content .important-note {
+  background: rgba(201,168,76,0.08);
+  border: 1.5px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+  margin: var(--space-6) 0;
+}
+
+.post-content .islamic-divider {
+  text-align: center;
+  color: var(--color-accent);
+  font-size: var(--font-size-2xl);
+  margin: var(--space-10) 0;
+  opacity: 0.5;
+  letter-spacing: 0.5em;
+}
+
+/* References */
+.entry-references {
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  margin: var(--space-10) 0;
+}
+
+.references-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-xl);
+  color: var(--color-primary);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.references-list { padding-right: var(--space-6); }
+.reference-item { margin-bottom: var(--space-4); font-size: var(--font-size-sm); }
+.ref-text { color: var(--color-text); display: block; }
+.ref-book { color: var(--color-primary); font-style: normal; font-weight: 600; font-size: var(--font-size-xs); }
+
+/* Tags */
+.entry-tags {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin: var(--space-8) 0;
+  padding: var(--space-5) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.entry-tags-label {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.entry-tag {
+  font-size: var(--font-size-xs);
+  padding: var(--space-1) var(--space-3);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.entry-tag:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Post Navigation */
+.post-navigation {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin: var(--space-10) 0;
+}
+
+.post-nav-link {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-5);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+  color: var(--color-text);
+  transition: all var(--transition-fast);
+}
+
+.post-nav-link:hover {
+  border-color: var(--color-primary);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.post-nav-link--next { text-align: left; }
+
+.nav-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.nav-title {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Author Box */
+.author-box {
+  display: flex;
+  gap: var(--space-6);
+  align-items: flex-start;
+  padding: var(--space-8);
+  background: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  margin: var(--space-10) 0;
+}
+
+.author-box-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-accent);
+  flex-shrink: 0;
+}
+
+.author-box-name { font-size: var(--font-size-xl); font-weight: 700; margin-bottom: var(--space-2); }
+.author-box-name a { color: var(--color-text); text-decoration: none; }
+.author-box-name a:hover { color: var(--color-primary); }
+.author-box-bio { font-size: var(--font-size-sm); color: var(--color-text-muted); line-height: 1.7; margin-bottom: var(--space-4); }
+
+/* Related Posts */
+.related-posts { margin: var(--space-12) 0; }
+.related-posts-title {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--color-border);
+  position: relative;
+}
+.related-posts-title::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  right: 0;
+  width: 50px;
+  height: 2px;
+  background: var(--color-accent);
+}
+
+/* Sticky Share Sidebar */
+.share-bar-sticky {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-8));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-self: start;
+}
+
+.share-sticky-btn {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  font-family: inherit;
+}
+
+.share-sticky-btn:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-surface-2); }
+.share-sticky-btn--wa:hover  { border-color: #25D366; color: #25D366; }
+.share-sticky-btn--tg:hover  { border-color: #0088CC; color: #0088CC; }
+
+/* Fatwa specific */
+.fatwa-scholar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--space-4);
+  border-right: 3px solid var(--color-accent);
+}
+.scholar-name { font-weight: 700; color: var(--color-primary); }
+
+/* Q&A specific */
+.qna-question-box {
+  display: flex;
+  gap: var(--space-4);
+  background: linear-gradient(135deg, var(--color-primary-dark, #093428), var(--color-primary));
+  color: #fff;
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  margin-bottom: var(--space-8);
+}
+.question-icon {
+  font-size: 3rem;
+  color: var(--color-accent);
+  font-weight: 900;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.question-title { color: #fff; font-size: var(--font-size-2xl); }
+.question-summary { font-size: var(--font-size-sm); color: rgba(255,255,255,0.8); line-height: var(--line-height-urdu); margin-top: var(--space-3); }
+.questioner-name { font-size: var(--font-size-xs); color: rgba(255,255,255,0.6); margin-top: var(--space-3); }
+.answer-by {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+}
+
+/* Audio Player */
+.audio-player-wrapper {
+  background: var(--color-charcoal);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  margin: var(--space-8) 0;
+}
+
+.custom-audio-player { color: #fff; }
+.audio-controls { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
+
+.audio-play-pause {
+  width: 52px; height: 52px;
+  background: var(--color-accent);
+  color: var(--color-black);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+.audio-play-pause:hover { background: var(--color-accent-light, #e2c97e); transform: scale(1.05); }
+
+.audio-time { font-size: var(--font-size-sm); color: rgba(255,255,255,0.8); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.audio-time-sep { opacity: 0.4; margin: 0 2px; }
+
+.audio-progress {
+  flex: 1;
+  min-width: 120px;
+  cursor: pointer;
+  padding: var(--space-3) 0;
+}
+.audio-progress-track {
+  height: 4px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 2px;
+  position: relative;
+}
+.audio-progress-fill {
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  left: auto;
+  background: var(--color-accent);
+  border-radius: 2px;
+  width: 0%;
+  transition: width 100ms linear;
+}
+.audio-progress-thumb {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate(-50%, -50%);
+  width: 14px; height: 14px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+}
+
+.audio-mute {
+  color: rgba(255,255,255,0.7);
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: var(--space-1);
+  transition: color var(--transition-fast);
+}
+.audio-mute:hover { color: #fff; }
+
+.audio-volume-slider {
+  width: 70px;
+  -webkit-appearance: none;
+  height: 3px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 2px;
+  cursor: pointer;
+}
+.audio-volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 12px; height: 12px;
+  background: var(--color-accent);
+  border-radius: 50%;
+}
+
+.audio-speed-select {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.8);
+  border-radius: var(--radius-sm);
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-xs);
+  cursor: pointer;
+}
+
+.audio-download {
+  color: rgba(255,255,255,0.7);
+  border-color: rgba(255,255,255,0.2);
+  text-decoration: none;
+}
+.audio-download:hover { color: #fff; border-color: #fff; }
+
+.audio-transcript { margin-top: var(--space-8); }
+.transcript-title { font-size: var(--font-size-xl); font-weight: 700; margin-bottom: var(--space-4); color: var(--color-primary); }
+
+/* Lecture Details */
+.lecture-details {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+  margin: var(--space-4) 0;
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+.lecture-speaker, .lecture-series, .lecture-duration, .entry-date {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* Comments */
+.comments-area { margin: var(--space-12) 0; }
+.comments-title { font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: var(--space-8); padding-bottom: var(--space-4); border-bottom: 2px solid var(--color-border); }
+.comment-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: var(--space-6); }
+.comment-item { }
+.comment-body { background: var(--color-surface-2); border-radius: var(--radius-lg); padding: var(--space-5); border: 1px solid var(--color-border); }
+.comment-meta { display: flex; align-items: flex-start; gap: var(--space-4); margin-bottom: var(--space-4); }
+.comment-avatar { width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0; }
+.comment-author-name { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-text); }
+.comment-date { font-size: var(--font-size-xs); color: var(--color-text-muted); }
+.comment-author-info { flex: 1; }
+.comment-actions { margin-right: auto; }
+.comment-content { font-size: var(--font-size-sm); line-height: 1.7; }
+.comment-awaiting-moderation { color: var(--color-text-muted); font-size: var(--font-size-xs); font-style: italic; margin-bottom: var(--space-2); }
+.reply-link a { font-size: var(--font-size-xs); color: var(--color-primary); text-decoration: none; font-weight: 600; }
+
+.comment-form { margin-top: var(--space-10); }
+#reply-title { font-size: var(--font-size-2xl); font-weight: 700; margin-bottom: var(--space-6); }
+.comment-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); margin-bottom: var(--space-4); }
+.comment-form-col label { display: block; font-size: var(--font-size-sm); font-weight: 600; margin-bottom: var(--space-2); }
+
+/* Responsive Single */
+@media (max-width: 768px) {
+  .single-post-layout { grid-template-columns: 1fr; }
+  .share-bar-sticky { display: none; }
+  .post-navigation { grid-template-columns: 1fr; }
+  .author-box { flex-direction: column; text-align: center; }
+  .author-box-avatar { margin: 0 auto; }
+  .comment-form-row { grid-template-columns: 1fr; }
+  .qna-question-box { flex-direction: column; }
+  .audio-controls { flex-wrap: wrap; }
+}

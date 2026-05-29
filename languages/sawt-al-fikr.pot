@@ -1,0 +1,77 @@
+# Copyright (C) 2024 Sawt Al Fikr
+# This file is distributed under the same license as the Sawt Al Fikr package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sawt Al Fikr 1.0.0\n"
+"Report-Msgid-Bugs-To: https://sawtalfikr.com\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Urdu <urduwp@lists.wordpress.org>\n"
+"Language: ur\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: sawt-al-fikr\n"
+
+#. Theme Name of the plugin
+msgid "Sawt Al Fikr"
+msgstr ""
+
+#. Theme URI of the plugin
+msgid "https://sawtalfikr.com"
+msgstr ""
+
+#. Author of the plugin
+msgid "Sawt Al Fikr Team"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://sawtalfikr.com"
+msgstr ""
+
+#. Description of the plugin
+msgid "Premium Islamic Urdu + Arabic Digital Publication Platform"
+msgstr ""
+
+#: functions.php
+msgid "صوت الفکر"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Primary Navigation / مرکزی مینو"
+msgstr ""
+
+#: inc/theme-setup.php
+msgid "Mobile Menu / موبائل مینو"
+msgstr ""
+
+#: template-parts/sections/hero-slider.php
+msgid "مزید پڑھیں"
+msgstr ""
+
+#: template-parts/sections/newsletter.php
+msgid "علمی اپڈیٹس حاصل کریں"
+msgstr ""
+
+#: template-parts/sections/newsletter.php
+msgid "ہفتہ وار اسلامی مضامین اپنے ای میل پر پائیں"
+msgstr ""
+
+#: template-parts/sections/newsletter.php
+msgid "سبسکرائب کریں"
+msgstr ""
+
+#: inc/helpers.php
+msgid "%d منٹ"
+msgstr ""
+
+#: inc/ajax-handlers.php
+msgid "شکریہ! آپ سبسکرائب ہو گئے۔"
+msgstr ""
+
+#: inc/helpers.php
+msgid "صفحہ اول"
+msgstr ""

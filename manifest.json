@@ -1,0 +1,24 @@
+{
+  "name": "صوت الفکر",
+  "short_name": "صوت الفکر",
+  "description": "علم کی روشنی، فکر کی آواز — اسلامی علمی پلیٹ فارم",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f4ef",
+  "theme_color": "#0d4f3c",
+  "orientation": "portrait-primary",
+  "lang": "ur",
+  "dir": "rtl",
+  "categories": ["education", "news", "religion"],
+  "icons": [
+    {
+      "src": "/wp-content/themes/sawt-al-fikr/assets/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

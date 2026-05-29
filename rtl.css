@@ -1,0 +1,256 @@
+/*
+ * RTL Stylesheet — Sawt Al Fikr
+ * WordPress auto-loads this file when is_rtl() is true.
+ * This file handles RTL-specific overrides for LTR-written CSS.
+ */
+
+/* ============================================================
+   Base Direction (already RTL by default, but re-enforcing)
+   ============================================================ */
+body {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ============================================================
+   Margin / Padding Swaps
+   ============================================================ */
+.alignleft  { float: right; margin-left: var(--space-6); margin-right: 0; }
+.alignright { float: left;  margin-right: var(--space-6); margin-left: 0; }
+
+/* Breadcrumb separator flip */
+.breadcrumb-separator { transform: scaleX(-1); }
+
+/* ============================================================
+   Header — RTL
+   ============================================================ */
+.site-header .header-inner {
+  flex-direction: row;
+}
+
+.site-nav > ul {
+  flex-direction: row;
+}
+
+.site-nav .sub-menu {
+  right: 0;
+  left: auto;
+}
+
+.mobile-menu-toggle {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.header-actions {
+  flex-direction: row;
+}
+
+/* ============================================================
+   Off-canvas Mobile Menu — RTL: opens from left
+   ============================================================ */
+.mobile-menu-panel {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+}
+
+.mobile-menu-panel.is-open {
+  transform: translateX(0);
+}
+
+/* ============================================================
+   Dropdown Menus
+   ============================================================ */
+.site-nav li:hover > .sub-menu,
+.site-nav li:focus-within > .sub-menu {
+  right: 0;
+  left: auto;
+}
+
+/* ============================================================
+   Sidebar Position — RTL: sidebar on left
+   ============================================================ */
+.content-with-sidebar {
+  grid-template-columns: 1fr 320px;
+}
+
+/* ============================================================
+   Post Cards
+   ============================================================ */
+.post-card-meta {
+  flex-direction: row;
+}
+
+.post-card-category {
+  margin-left: var(--space-2);
+  margin-right: 0;
+}
+
+/* ============================================================
+   Author Box
+   ============================================================ */
+.author-box-avatar {
+  margin-left: var(--space-6);
+  margin-right: 0;
+}
+
+/* ============================================================
+   Share Bar — Sticky (RTL: fixed left side)
+   ============================================================ */
+.share-bar-sticky {
+  right: auto;
+  left: var(--space-4);
+}
+
+/* ============================================================
+   WhatsApp Sticky Button — RTL: bottom left
+   ============================================================ */
+.whatsapp-sticky {
+  right: auto;
+  left: var(--space-6);
+}
+
+/* ============================================================
+   Back to Top — RTL: bottom right
+   ============================================================ */
+#back-to-top {
+  left: auto;
+  right: var(--space-6);
+}
+
+/* ============================================================
+   Hero Slider Navigation
+   ============================================================ */
+.slider-prev { right: auto; left: var(--space-4); }
+.slider-next { left: auto; right: var(--space-4); }
+
+/* ============================================================
+   TOC — Table of Contents
+   ============================================================ */
+.toc-list {
+  border-right: 3px solid var(--color-accent);
+  border-left: none;
+  padding-right: var(--space-4);
+  padding-left: 0;
+}
+
+/* ============================================================
+   Form Inputs — RTL alignment
+   ============================================================ */
+.form-input,
+.form-textarea,
+.form-select {
+  direction: rtl;
+  text-align: right;
+}
+
+/* ============================================================
+   Blockquote border — RTL: border on right
+   ============================================================ */
+blockquote {
+  border-right: 4px solid var(--color-accent);
+  border-left: none;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+/* ============================================================
+   Hadith Box border — RTL
+   ============================================================ */
+.hadith-box {
+  border-right: 4px solid var(--color-accent);
+  border-left: none;
+  border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+}
+
+/* ============================================================
+   Section Header Accent Line
+   ============================================================ */
+.section-header::after {
+  right: 0;
+  left: auto;
+}
+
+/* ============================================================
+   Category Navigation Bar — horizontal scroll RTL
+   ============================================================ */
+.category-nav-bar ul {
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+/* ============================================================
+   Footer Columns — RTL flex order
+   ============================================================ */
+.footer-main-grid {
+  direction: rtl;
+}
+
+/* ============================================================
+   Audio Player — RTL controls
+   ============================================================ */
+.audio-progress-bar {
+  direction: ltr; /* Progress bars fill left-to-right regardless of RTL */
+}
+
+/* ============================================================
+   Reading Progress Bar — fill from right in RTL
+   ============================================================ */
+#reading-progress-bar {
+  right: 0;
+  left: auto;
+  background: linear-gradient(to right, var(--color-accent), var(--color-primary));
+}
+
+/* ============================================================
+   Numbered Lists in Post Content
+   ============================================================ */
+.post-content ol {
+  padding-right: var(--space-6);
+  padding-left: 0;
+}
+
+.post-content ul {
+  padding-right: var(--space-6);
+  padding-left: 0;
+}
+
+.post-content li::marker {
+  color: var(--color-accent);
+}
+
+/* ============================================================
+   Comment Meta
+   ============================================================ */
+.comment-meta {
+  flex-direction: row;
+}
+
+.comment-avatar {
+  margin-left: var(--space-4);
+  margin-right: 0;
+}
+
+/* ============================================================
+   Trending Topics Pills
+   ============================================================ */
+.trending-topics-bar {
+  direction: rtl;
+  justify-content: flex-end;
+}
+
+/* ============================================================
+   Search Results Dropdown
+   ============================================================ */
+.search-results-dropdown {
+  right: 0;
+  left: auto;
+}
+
+/* ============================================================
+   Admin Notice — RTL
+   ============================================================ */
+.notice {
+  border-right: 4px solid var(--color-primary);
+  border-left: none;
+}

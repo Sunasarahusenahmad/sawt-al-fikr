@@ -1,0 +1,18 @@
+/* ============================================================
+   Admin CSS — Sawt Al Fikr
+   WordPress admin panel and editor styles
+   ============================================================ */
+
+.sef-content-guide ul { margin-top: 4px; }
+.sef-content-guide code { background: #f0f0f1; padding: 2px 6px; border-radius: 3px; font-size: 12px; }
+
+/* Meta box grids */
+.sef-meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.sef-meta-field label { display: block; font-weight: 600; margin-bottom: 4px; font-size: 13px; }
+.sef-meta-field input[type=text],
+.sef-meta-field input[type=number],
+.sef-meta-field select { width: 100%; padding: 6px 10px; border: 1px solid #ddd; border-radius: 4px; }
+.sef-repeater-row { display: flex; gap: 8px; margin-bottom: 8px; align-items: flex-start; }
+.sef-repeater-row input { flex: 1; }
+.sef-add-ref { margin-top: 8px; }
+.sef-views-display { background: #f5f5f5; padding: 6px 12px; border-radius: 4px; font-weight: 700; font-size: 16px; display: inline-block; }

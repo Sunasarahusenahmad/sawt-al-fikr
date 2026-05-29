@@ -1,0 +1,117 @@
+/* ============================================================
+   Dark Mode Overrides — Sawt Al Fikr
+   ============================================================ */
+
+[data-theme="dark"] {
+  /* Topbar */
+  --color-primary-dark: #0a2e22;
+}
+
+[data-theme="dark"] .site-header {
+  border-bottom-color: rgba(255,255,255,0.06);
+}
+
+[data-theme="dark"] .post-card,
+[data-theme="dark"] .featured-card,
+[data-theme="dark"] .author-card,
+[data-theme="dark"] .most-viewed-item,
+[data-theme="dark"] .toc-container,
+[data-theme="dark"] .entry-references,
+[data-theme="dark"] .author-box,
+[data-theme="dark"] .post-nav-link,
+[data-theme="dark"] .comment-body,
+[data-theme="dark"] .reading-tools {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .search-input {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+[data-theme="dark"] .search-results-dropdown {
+  background: var(--color-charcoal);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .search-result-link:hover {
+  background: var(--color-surface-2);
+}
+
+[data-theme="dark"] .trending-topics-bar {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .category-nav-bar {
+  background: var(--color-charcoal);
+  border-top-color: var(--color-border);
+}
+
+[data-theme="dark"] .post-card-image--placeholder {
+  background: var(--color-surface-2);
+}
+
+[data-theme="dark"] .post-card-share {
+  background: var(--color-charcoal);
+}
+
+[data-theme="dark"] .font-size-controls {
+  background: var(--color-charcoal);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .share-sticky-btn {
+  background: var(--color-charcoal);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .toc-link.is-active,
+[data-theme="dark"] .toc-link:hover {
+  background: var(--color-charcoal);
+}
+
+[data-theme="dark"] .footer-nl-input,
+[data-theme="dark"] .newsletter-input {
+  background: rgba(255,255,255,0.05);
+  border-color: rgba(255,255,255,0.1);
+}
+
+[data-theme="dark"] .daily-ayah {
+  background: var(--color-surface);
+}
+
+[data-theme="dark"] .error-number {
+  color: var(--color-surface-2);
+}
+
+[data-theme="dark"] .qna-question-box {
+  background: linear-gradient(135deg, #0a2820, #0d4f3c);
+}
+
+[data-theme="dark"] .audio-player-wrapper {
+  background: #111;
+}
+
+[data-theme="dark"] .mobile-menu-panel {
+  background: var(--color-charcoal);
+}
+
+[data-theme="dark"] .mobile-menu li a {
+  border-bottom-color: var(--color-border);
+}
+
+[data-theme="dark"] .value-card {
+  background: var(--color-surface-2);
+}
+
+[data-theme="dark"] .course-preview-card {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .contact-card {
+  background: var(--color-surface-2);
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+  <polygon points="35,14 55,14 63,27 55,40 35,40 27,27" fill="none" stroke="#0d4f3c" stroke-width="1.5"/>
+  <circle cx="45" cy="27" r="4" fill="#0d4f3c"/>
+  <text x="80" y="36" font-family="Cairo,sans-serif" font-size="24" font-weight="700" fill="#0d4f3c">صوت الفكر</text>
+  <line x1="80" y1="42" x2="220" y2="42" stroke="#c9a84c" stroke-width="1" opacity="0.6"/>
+</svg>
