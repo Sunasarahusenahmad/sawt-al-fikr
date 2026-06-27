@@ -1,0 +1,110 @@
+{
+  "common": {
+    "brand": "Sawt al-Fikr",
+    "tagline": "The Voice of Thought",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "loading": "Loading…",
+    "search": "Search",
+    "submit": "Submit",
+    "share": "Share",
+    "shareWhatsapp": "Share on WhatsApp",
+    "joinChannel": "Join our WhatsApp Channel",
+    "minRead": "{count, plural, one {# min read} other {# min read}}",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Pagination",
+    "backToArticles": "Back to articles",
+    "copyLink": "Copy link",
+    "copied": "Copied!",
+    "all": "All",
+    "errorTitle": "Something went wrong",
+    "errorMessage": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "articles": {
+    "title": "Articles",
+    "subtitle": "Reflections and lessons across the Islamic sciences.",
+    "empty": "No articles found.",
+    "translationNotice": "This content is shown in English as a translation is not yet available."
+  },
+  "videos": {
+    "title": "Videos",
+    "subtitle": "Watch lectures and reflections on Islamic knowledge.",
+    "empty": "No videos found.",
+    "watch": "Watch video"
+  },
+  "questions": {
+    "title": "Questions",
+    "subtitle": "Answers to common questions, in your language.",
+    "empty": "No questions found.",
+    "answered": "Answered",
+    "pending": "Awaiting answer",
+    "viewAnswer": "View answer",
+    "askCta": "Have a question? Ask us."
+  },
+  "about": {
+    "title": "About Sawt al-Fikr",
+    "intro": "Sawt al-Fikr — “The Voice of Thought” — is a multilingual platform dedicated to making authentic Islamic knowledge accessible across English, Hindi, Urdu, and Arabic.",
+    "missionTitle": "Our Mission",
+    "mission": "To break language barriers so that reliable, well-sourced Islamic content reaches every reader in their own language and script.",
+    "visionTitle": "Our Vision",
+    "vision": "A trusted digital reference where knowledge is presented with clarity, dignity, and care for every community we serve."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Questions, feedback, or corrections — we would love to hear from you.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "successTitle": "Thank you!",
+    "successMessage": "Your message has been received. We will get back to you soon.",
+    "errorMessage": "Something went wrong. Please try again.",
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageMin": "Message must be at least 10 characters."
+    }
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search articles, videos, questions…",
+    "prompt": "Enter a term to search the library.",
+    "resultsFor": "Results for “{query}”",
+    "noResults": "No results found for “{query}”."
+  },
+  "category": {
+    "empty": "Nothing here yet."
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "articles": "Articles",
+    "videos": "Videos",
+    "questions": "Questions",
+    "contact": "Contact",
+    "search": "Search",
+    "menu": "Menu",
+    "language": "Language"
+  },
+  "home": {
+    "heroTitle": "Authentic Islamic Knowledge, in Your Language",
+    "heroSubtitle": "Articles, videos, and answers — thoughtfully translated across English, Hindi, Urdu, and Arabic.",
+    "exploreArticles": "Explore Articles",
+    "askQuestion": "Ask a Question",
+    "featuredArticles": "Featured Articles",
+    "latestVideos": "Latest Videos",
+    "popularQuestions": "Popular Questions",
+    "browseByCategory": "Browse by Category"
+  },
+  "footer": {
+    "about": "About",
+    "quickLinks": "Quick Links",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "description": "A trusted, multilingual reference for Islamic knowledge — breaking language barriers so authentic content reaches every reader."
+  }
+}

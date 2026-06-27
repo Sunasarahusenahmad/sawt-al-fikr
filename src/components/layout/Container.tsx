@@ -1,0 +1,16 @@
+import { cn } from '@/lib/utils';
+
+/** Centered content container, max-width 1280px (Doc 07 §3). */
+export function Container({
+  className,
+  children,
+}: {
+  className?: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className={cn('mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8', className)}>
+      {children}
+    </div>
+  );
+}

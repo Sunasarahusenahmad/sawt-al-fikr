@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+/* =============================================================
+   Sawt al-Fikr — Design Tokens (Doc 07)
+   Premium Islamic luxury: emerald & gold, warm paper neutrals.
+   Tailwind v4 @theme generates utilities (bg-primary, text-accent,
+   font-naskh, rounded-lg, shadow-md, …) and emits CSS variables.
+   ============================================================= */
+@theme {
+  /* --- Brand --- */
+  --color-primary: #0d4f3c;
+  --color-primary-light: #1a7a5e;
+  --color-accent: #c9a84c;
+  --color-accent-light: #e2c97e;
+
+  /* --- Ink (neutrals) --- */
+  --color-black: #0a0a0a;
+  --color-charcoal: #1e1e1e;
+  --color-ink: #2c2c2c;
+  --color-muted: #6b6b6b;
+
+  /* --- Paper (neutrals) --- */
+  --color-page: #f8f4ef;
+  --color-beige: #f0e8d8;
+  --color-surface: #ffffff;
+  --color-surface-2: #f9f5f0;
+  --color-line: #e0d8cc;
+
+  /* --- Feedback (harmonized with palette, Doc 07 §1.2) --- */
+  --color-success: #1a7a5e;
+  --color-warning: #c9a84c;
+  --color-danger: #9e2b2b;
+  --color-info: #2f6f8f;
+  --color-success-bg: #e7f1ec;
+  --color-warning-bg: #f7efd9;
+  --color-danger-bg: #f6e7e7;
+  --color-info-bg: #e6eef2;
+
+  /* --- Fonts (one per script, Doc 07 §4.1) --- */
+  --font-latin: var(--font-latin), system-ui, sans-serif;
+  --font-devanagari: var(--font-devanagari), var(--font-latin), sans-serif;
+  --font-naskh: var(--font-naskh), serif;
+  --font-nastaliq: var(--font-nastaliq), var(--font-naskh), serif;
+
+  /* --- Radius (Doc 07 §6.1) --- */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* --- Shadows: soft, warm, low-contrast (Doc 07 §5) --- */
+  --shadow-xs: 0 1px 2px rgba(10, 10, 10, 0.05);
+  --shadow-sm: 0 2px 6px rgba(10, 10, 10, 0.06);
+  --shadow-md: 0 6px 18px rgba(10, 10, 10, 0.08);
+  --shadow-lg: 0 14px 36px rgba(10, 10, 10, 0.1);
+  --shadow-xl: 0 24px 60px rgba(10, 10, 10, 0.14);
+  --shadow-gold: 0 4px 14px rgba(201, 168, 76, 0.25);
+}
+
+/* Semantic + interaction tokens (Doc 07 §1.2) */
+:root {
+  --focus-ring: rgba(26, 122, 94, 0.45);
+  --overlay-scrim: rgba(10, 10, 10, 0.55);
+}
+
+/* =============================================================
+   Base layer
+   ============================================================= */
+@layer base {
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Visible, accessible focus ring on all interactive elements (Doc 07 §16) */
+  :focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--focus-ring);
+    border-radius: var(--radius-sm);
+  }
+
+  /* RTL typography tuning (Doc 04 §3.4 / Doc 07 §4.4):
+     Naskh & Nastaliq need more leading; never letter-spacing/justify. */
+  [dir="rtl"] {
+    line-height: 2;
+    letter-spacing: normal;
+  }
+  .font-nastaliq {
+    line-height: 2.1;
+  }
+}
+
+/* =============================================================
+   Utilities & decorative treatments
+   ============================================================= */
+@layer utilities {
+  /* Premium gold hairline divider (Doc 07 §2.5 / §6.2) */
+  .gold-rule {
+    height: 1px;
+    border: 0;
+    background: linear-gradient(
+      to right,
+      transparent,
+      var(--color-accent),
+      transparent
+    );
+  }
+
+  /* Line clamping for card titles/excerpts */
+  .clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Respect reduced motion (Doc 02 a11y / Doc 07 §13.3) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

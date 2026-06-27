@@ -1,0 +1,10 @@
+import { createNavigation } from 'next-intl/navigation';
+import { routing } from './routing';
+
+/**
+ * Locale-aware navigation helpers. Use these instead of next/link &
+ * next/navigation so the active locale prefix is preserved automatically
+ * (Doc 02 §7.5 — LanguageSwitcher preserves the current path).
+ */
+export const { Link, redirect, usePathname, useRouter, getPathname } =
+  createNavigation(routing);
